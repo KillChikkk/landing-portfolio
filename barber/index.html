@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru" data-type="place" data-radius="sharp" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ульмар: барбершоп в Вахитовском районе Казани</title>
+<meta name="description" content="Мужские стрижки от 1 450 ₽, моделирование бороды и бритьё опасной бритвой. Запись онлайн, открыто каждый день с 10:00 до 21:00.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ульмар: барбершоп в Казани">
+<meta property="og:description" content="Стрижки, борода и бритьё опасной бритвой в Вахитовском районе.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<!-- <link rel="canonical" href="https://[домен клиента]/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..600&family=Jost:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f2f2f2; --p-ink: #0a0a0a; --p-muted: #6b6b6b;
+  --p-accent: #d92b21; --p-accent-ink: #ffffff; --p-action: #d92b21; --p-action-ink: #ffffff;
+  --p-inv-bg: #000000; --p-inv-surface: #010101; --p-inv-ink: #ffffff; --p-inv-muted: #868686;
+  --p-inv-accent: #d92b21; --p-inv-accent-ink: #ffffff; --p-inv-action: #d92b21; --p-inv-action-ink: #ffffff;
+  --font-display: "EB Garamond", Georgia, serif;
+  --font-text: "Jost", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.012em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+  .type-moment { margin: 0 0 var(--s-7); font: var(--display-weight) clamp(48px, 7vw, 104px)/1.02 var(--font-display); letter-spacing: -0.03em; }
+  .type-moment a { display: block; color: inherit; background: none; text-decoration: none; }
+  .type-moment a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 10px; }
+  .group__label { margin: 0 0 var(--s-3); }
+  .strip { margin-top: var(--s-7); }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #prices .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    #prices .grid > .span-4 { grid-column: auto; }
+    #prices .strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    #prices .strip > .span-3 { grid-column: auto; }
+    #prices .strip .pl-photo { --pl-r: .7 !important; }
+    #visit .pl-photo, #booking .pl-photo { --pl-r: 2.5 !important; }
+    #visit .type-moment { font-size: 56px; }
+    #booking textarea { min-height: 72px; }
+  }
+  @media (max-width: 639px) {
+    #visit .type-moment { font-size: 40px; margin-bottom: var(--s-5); }
+    #visit .visit__address { display: none; }
+    #booking .pl-photo { --pl-r: .8 !important; margin-top: var(--s-6); }
+    #prices .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #prices .strip > .span-3 { grid-column: auto; }
+    #prices .strip .pl-photo { --pl-r: .65 !important; }
+  }
+  .credits > summary::after { content: "Источники"; }
+  .credits[open] > summary::after { content: "Скрыть"; }
+</style>
+</head>
+<body>
+<!-- type: place (барбершоп)
+     deal: hero place (printed), nav nav-split, footer footer-columns, close close-photo, rhythm space, buttons block,
+     mark stack, offer strip, place pair (not used: compact page), type moment address, rooms side (not used)
+     palette white-signal-red: белый зал и красный цвет полос на столбе у входа барбершопа; type garamond
+     (первые три пары без кириллицы)
+     moments: picture-develops на фото у формы записи -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержанию</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Ульмар</a>
+    <nav class="nav__links" aria-label="Главное меню">
+      <div class="nav__item"><a class="nav__link" href="#visit">Адрес</a></div>
+      <div class="nav__item"><a class="nav__link" href="#prices">Цены</a></div>
+      <div class="nav__item"><a class="nav__link" href="#booking">Запись</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#booking">Записаться на стрижку</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill><source media="(max-width: 639px)" srcset="assets/img/photo-f98767799-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f98767799-1280.webp" srcset="assets/img/photo-f98767799-500.webp 500w, assets/img/photo-f98767799-960.webp 960w, assets/img/photo-f98767799-1280.webp 1280w" sizes="100vw" width="1280" height="962" alt="Старинное кресло барбера с кожаной обивкой у кирпичной стены, рядом раковины для мытья головы" style="--ly-pos: 50% 40%" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="зал барбершопа"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Барбершоп в Вахитовском районе Казани</h1>
+        <p class="hero__lead">Стрижки, борода и бритьё опасной бритвой. Каждый день с <span data-assumed>10:00 до 21:00</span>.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#booking">Записаться на стрижку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Где мы находимся</h2>
+      <p class="type-moment"><a href="https://www.openstreetmap.org/search?query=%D0%92%D0%B0%D1%85%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C">Вахитовский район, Казань</a></p>
+      <div class="grid grid--top">
+        <div class="visit visit--card span-6">
+          <div class="visit__head"><p class="t-label muted">Часы работы</p></div>
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Вахитовский район<br>Казань</address>
+              <a class="link" href="https://www.openstreetmap.org/search?query=%D0%92%D0%B0%D1%85%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C">Посмотреть район</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Europe/Moscow" data-assumed><dt data-days="mon-sun">Пн–Вс</dt><dd>10:00–21:00</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>Запись</span><span>Через форму на этой странице</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.333"><img src="assets/img/photo-f32300357.webp" srcset="assets/img/photo-f32300357-500.webp 500w, assets/img/photo-f32300357-960.webp 960w, assets/img/photo-f32300357.webp 1280w" sizes="(max-width: 1023px) 100vw, 588px" width="1280" height="962" alt="Зал барбершопа: раковины для мытья головы, зеркала и бордовые кресла" loading="lazy" decoding="async" data-source="stand-in" data-subject="зал"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prices" style="--h: 1; --hm: 2" aria-labelledby="prices-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="prices-h">Услуги и цены</h2>
+        <p>Цена одна у любого мастера.</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-4">
+          <p class="t-label group__label">Стрижки</p>
+          <ul class="rows">
+            <li><span class="rows__name">Мужская стрижка</span><span class="rows__value" data-assumed>1 450 ₽</span></li>
+            <li><span class="rows__name">Под машинку</span><span class="rows__value" data-assumed>850 ₽</span></li>
+            <li><span class="rows__name">Детская, до 12 лет</span><span class="rows__value" data-assumed>1 050 ₽</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label group__label">Борода и бритьё</p>
+          <ul class="rows">
+            <li><span class="rows__name">Моделирование бороды</span><span class="rows__value" data-assumed>950 ₽</span></li>
+            <li><span class="rows__name">Бритьё опасной бритвой</span><span class="rows__value" data-assumed>1 250 ₽</span></li>
+            <li><span class="rows__name">Стрижка и борода</span><span class="rows__value" data-assumed>2 150 ₽</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label group__label">Уход</p>
+          <ul class="rows">
+            <li><span class="rows__name">Камуфляж седины</span><span class="rows__value" data-assumed>1 150 ₽</span></li>
+            <li><span class="rows__name">Укладка</span><span class="rows__value" data-assumed>550 ₽</span></li>
+            <li><span class="rows__name">Мытьё головы</span><span class="rows__value" data-assumed>350 ₽</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid strip">
+        <figure class="pl-photo span-3" style="--pl-r: 1"><img src="assets/img/photo-f14976199.webp" srcset="assets/img/photo-f14976199-500.webp 500w, assets/img/photo-f14976199-960.webp 960w" sizes="(max-width: 639px) 340px, 376px" width="1280" height="962" alt="Помазок с пеной в металлической чаше для бритья" loading="lazy" decoding="async" data-source="stand-in" data-subject="бритьё"></figure>
+        <figure class="pl-photo span-3" style="--pl-r: 1"><img src="assets/img/photo-f153967571-960.webp" srcset="assets/img/photo-f153967571-500.webp 500w, assets/img/photo-f153967571-960.webp 960w" sizes="(max-width: 639px) 340px, 376px" width="960" height="1280" alt="Опасная бритва с чёрной ручкой на деревянном столе" loading="lazy" decoding="async" data-source="stand-in" data-subject="бритва"></figure>
+        <figure class="pl-photo span-3" style="--pl-r: 1"><img src="assets/img/photo-f138037925.webp" srcset="assets/img/photo-f138037925-500.webp 500w, assets/img/photo-f138037925-960.webp 960w" sizes="(max-width: 639px) 340px, 376px" width="1280" height="962" alt="Помазок из натурального ворса с зелёной ручкой" loading="lazy" decoding="async" data-source="stand-in" data-subject="помазок"></figure>
+        <figure class="pl-photo span-3" style="--pl-r: 1"><img src="assets/img/photo-f85184047.webp" srcset="assets/img/photo-f85184047-500.webp 500w, assets/img/photo-f85184047-960.webp 960w" sizes="(max-width: 639px) 340px, 376px" width="1280" height="853" alt="Станки и помазки на подставках в ряд" loading="lazy" decoding="async" data-source="stand-in" data-subject="инструменты"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="booking" style="--h: 1; --hm: 2" aria-labelledby="booking-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="booking-h">Запись на стрижку</h2>
+        <p>Подтвердим время письмом на вашу почту.</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-6">
+          <form class="form" action="mailto:hello@ulmar.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Заявка на стрижку отправлена. Подтвердим время письмом." data-sending="Отправляем" data-fix="Исправьте отмеченные поля: {n}." novalidate>
+              <div class="field"><label for="f-name">Имя</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="field__error" id="f-name-err" hidden>Напишите, как к вам обращаться.</p></div>
+              <div class="field"><label for="f-email">Почта</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+                <p class="field__error" id="f-email-err" hidden>Напишите почту с @, например name@mail.ru.</p></div>
+              <div class="field"><label for="f-service">Услуга</label>
+                <input id="f-service" name="service" type="text" autocomplete="off" required aria-describedby="f-service-err">
+                <p class="field__error" id="f-service-err" hidden>Напишите услугу, например «мужская стрижка».</p></div>
+              <div class="field"><label for="f-date">День и время</label>
+                <input id="f-date" name="date" type="text" autocomplete="off" required aria-describedby="f-date-err">
+                <p class="field__error" id="f-date-err" hidden>Напишите день и удобное время.</p></div>
+              <div class="field field--full"><label for="f-note">Комментарий для мастера</label>
+                <textarea id="f-note" name="note" autocomplete="off"></textarea></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Записаться на стрижку</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+            <p class="t-small muted">Если время занято, предложим ближайшее свободное.</p>
+          </form>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.333" data-moment="picture-develops"><img src="assets/img/photo-f115207178.webp" srcset="assets/img/photo-f115207178-500.webp 500w, assets/img/photo-f115207178-960.webp 960w, assets/img/photo-f115207178.webp 1280w" sizes="(max-width: 639px) 650px, (max-width: 1023px) 100vw, 588px" width="1280" height="853" alt="Кресло барбера в зале с растениями в кадках и дневным светом из окна" loading="lazy" decoding="async" data-source="stand-in" data-subject="рабочее место"></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Свободное кресло каждый день</h2><p class="t-lead">Открыто с <span data-assumed>10:00 до 21:00</span>, без выходных.</p></div>
+        <a class="btn btn--primary" href="#booking">Записаться на стрижку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="assets/img/photo-f101285686.webp" srcset="assets/img/photo-f101285686-500.webp 500w, assets/img/photo-f101285686-960.webp 960w, assets/img/photo-f101285686.webp 1280w" sizes="(max-width: 639px) 650px, 100vw" width="1280" height="853" alt="Чёрно-белый снимок зала: два кресла перед зеркалами и шахматный пол" loading="lazy" decoding="async" style="--pos: 50% 70%" data-source="stand-in" data-subject="зал"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-3 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Ульмар</a>
+          <p class="footer__lede">Мужские стрижки и бритьё в Вахитовском районе Казани.</p>
+        </div>
+        <div class="span-3 footer__col"><h3>Барбершоп</h3><ul><li><a href="#prices">Цены</a></li><li><a href="#booking">Запись</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Адрес</h3><ul><li><a href="#visit">Вахитовский район, Казань</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Часы работы</h3><ul><li><span data-assumed>Каждый день, 10:00–21:00</span></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Ульмар</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Фото: Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Быстрые действия">
+  <a class="btn btn--primary" href="#booking">Записаться на стрижку</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

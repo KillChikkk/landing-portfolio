@@ -18,7 +18,7 @@
     header p { color: var(--muted); font-size: 18px; max-width: 620px; }
     .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
     .skills span { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font-size: 14px; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-bottom: 72px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; padding-bottom: 72px; }
     .work { background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; text-decoration: none; color: inherit; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
     .work:hover { transform: translateY(-4px); box-shadow: 0 24px 40px -24px rgba(0,0,0,.3); }
     .preview { height: 190px; padding: 22px; display: flex; flex-direction: column; justify-content: end; }
@@ -27,6 +27,8 @@
     .coffee { background: radial-gradient(circle at 80% 30%, rgba(208,138,76,.5), transparent 50%), #1b1410; color: #f3e6d3; }
     .repair { background: #2459ff; color: #fff; }
     .repair b mark { background: #ffd23f; color: #0e1220; padding: 0 6px; border-radius: 6px; }
+    .barber { background: #fff; color: #0a0a0a; font-family: 'EB Garamond', Georgia, serif; border-bottom: 4px solid #d92b21; }
+    .barber b { font-weight: 400; font-size: 28px; }
     .info { padding: 22px; flex: 1; display: flex; flex-direction: column; }
     .info h2 { font-size: 20px; margin-bottom: 6px; }
     .info p { color: var(--muted); font-size: 15px; margin-bottom: 16px; flex: 1; }
@@ -74,6 +76,15 @@
         <h2>Сервис ремонта техники</h2>
         <p>Калькулятор стоимости ремонта, маска ввода телефона, а выбор из калькулятора переносится в заявку.</p>
         <small>Яркий «продающий» стиль · 7 экранов</small>
+        <span class="open">Открыть →</span>
+      </div>
+    </a>
+    <a class="work" href="barber/index.html">
+      <div class="preview barber"><b>Барбершоп в Вахитовском районе Казани</b></div>
+      <div class="info">
+        <h2>Барбершоп</h2>
+        <p>Страница заведения: большое фото зала, часы работы, прайс с фотографиями инструментов и форма записи.</p>
+        <small>Строгий «фотографический» стиль · 5 экранов</small>
         <span class="open">Открыть →</span>
       </div>
     </a>
