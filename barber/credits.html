@@ -42,14 +42,30 @@
 <link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
 <style>
   .type-moment { margin: 0 0 var(--s-7); font: var(--display-weight) clamp(48px, 7vw, 104px)/1.02 var(--font-display); letter-spacing: -0.03em; }
-  .type-moment a { color: inherit; text-decoration: none; }
+  .type-moment a { display: block; color: inherit; background: none; text-decoration: none; }
+  .type-moment a:is(:hover, :focus-visible) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 10px; }
   .group__label { margin: 0 0 var(--s-3); }
   .strip { margin-top: var(--s-7); }
-  .form__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-5); }
-  .book-card { background: var(--g-alt); padding: var(--s-7); }
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #prices .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    #prices .grid > .span-4 { grid-column: auto; }
+    #prices .strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    #prices .strip > .span-3 { grid-column: auto; }
+    #prices .strip .pl-photo { --pl-r: .7 !important; }
+    #visit .pl-photo, #booking .pl-photo { --pl-r: 2.5 !important; }
+    #visit .type-moment { font-size: 56px; }
+    #booking textarea { min-height: 72px; }
+  }
+  @media (max-width: 639px) {
+    #visit .type-moment { font-size: 40px; margin-bottom: var(--s-5); }
+    #visit .visit__address { display: none; }
+    #booking .pl-photo { --pl-r: .8 !important; margin-top: var(--s-6); }
+    #prices .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #prices .strip > .span-3 { grid-column: auto; }
+    #prices .strip .pl-photo { --pl-r: .65 !important; }
+  }
   .credits > summary::after { content: "Источники"; }
   .credits[open] > summary::after { content: "Скрыть"; }
-  @media (max-width: 639px) { .form__row { grid-template-columns: minmax(0, 1fr); } .book-card { padding: var(--s-5); } }
 </style>
 </head>
 <body>
@@ -82,14 +98,14 @@
   <section class="credits-list" id="credits" aria-labelledby="credits-h">
     <h1 id="credits-h">Photograph credits</h1>
     <ul>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Barber_Bros_Co,_Isle_of_Capri,_Queensland_05.jpg">Kgbo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Jorj_barbershop_in_mashhad_iran_canon_photography_mostafa_meraji_08.jpg">Mostafameraji</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Afeitado_tradicional.JPG">CoffeeAddict</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Shaving_brush_green.jpg">יודוקוליס</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Straight_razor.jpg">Toxophilus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:E-Shave_Mach3_razor_handles_and_shaving_brushes_on_stands.jpg">East Midtown</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Barber_Tatsumiya_in_Kahoku,_Yamagata_2009-10-23.jpg">克年 三沢</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
       <li><a href="https://commons.wikimedia.org/wiki/File:Barber_shop,_Quebec_city,_Canada.jpg">Wilfredo Rodríguez (Wilfredor)</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Barber_Shop_%22Kinotoko%22_(Tokyo,_c.1910)_in_Meiji_Mura.jpg">Collin Grady</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Jorj_barbershop_in_mashhad_iran_canon_photography_mostafa_meraji_08.jpg">Mostafameraji</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
     </ul>
   </section>
 </main>
@@ -101,15 +117,15 @@
         <div><h2 id="close-h">Свободное кресло каждый день</h2><p class="t-lead">Открыто с <span data-assumed>10:00 до 21:00</span>, без выходных.</p></div>
         <a class="btn btn--primary" href="#booking">Записаться на стрижку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
-      <div class="close__media"><img src="assets/img/photo-f101285686.webp" srcset="assets/img/photo-f101285686-500.webp 500w, assets/img/photo-f101285686-960.webp 960w, assets/img/photo-f101285686.webp 1280w" sizes="100vw" width="1280" height="853" alt="Чёрно-белый снимок зала: два кресла перед зеркалами и шахматный пол" loading="lazy" decoding="async" style="--pos: 50% 70%" data-source="stand-in" data-subject="зал"></div>
+      <div class="close__media"><img src="assets/img/photo-f101285686.webp" srcset="assets/img/photo-f101285686-500.webp 500w, assets/img/photo-f101285686-960.webp 960w, assets/img/photo-f101285686.webp 1280w" sizes="(max-width: 639px) 650px, 100vw" width="1280" height="853" alt="Чёрно-белый снимок зала: два кресла перед зеркалами и шахматный пол" loading="lazy" decoding="async" style="--pos: 50% 70%" data-source="stand-in" data-subject="зал"></div>
     </div>
     <div class="closing__links">
       <div class="grid">
-        <div class="span-4 stack-4">
+        <div class="span-3 stack-4">
           <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span>Ульмар</a>
           <p class="footer__lede">Мужские стрижки и бритьё в Вахитовском районе Казани.</p>
         </div>
-        <div class="span-2 footer__col"><h3>Барбершоп</h3><ul><li><a href="#prices">Цены</a></li><li><a href="#booking">Запись</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Барбершоп</h3><ul><li><a href="#prices">Цены</a></li><li><a href="#booking">Запись</a></li></ul></div>
         <div class="span-3 footer__col"><h3>Адрес</h3><ul><li><a href="#visit">Вахитовский район, Казань</a></li></ul></div>
         <div class="span-3 footer__col"><h3>Часы работы</h3><ul><li><span data-assumed>Каждый день, 10:00–21:00</span></li></ul></div>
       </div>

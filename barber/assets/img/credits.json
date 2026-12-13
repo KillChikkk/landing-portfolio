@@ -18,21 +18,6 @@
    "source": "Wikimedia Commons"
   },
   {
-   "file": "photo-f115207178.webp",
-   "files": [
-    "photo-f115207178-500.webp",
-    "photo-f115207178-960.webp",
-    "photo-f115207178.webp"
-   ],
-   "id": "f115207178",
-   "alt": "Jorj barbershop in mashhad iran canon photography mostafa meraji 08",
-   "by": "Mostafameraji",
-   "licence": "CC0",
-   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "page": "https://commons.wikimedia.org/wiki/File:Jorj_barbershop_in_mashhad_iran_canon_photography_mostafa_meraji_08.jpg",
-   "source": "Wikimedia Commons"
-  },
-  {
    "file": "photo-f14976199.webp",
    "files": [
     "photo-f14976199-500.webp",
@@ -146,6 +131,57 @@
    "licence": "CC0",
    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "page": "https://commons.wikimedia.org/wiki/File:Barber_shop,_Quebec_city,_Canada.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f17278487.webp",
+   "files": [
+    "photo-f17278487-500.webp",
+    "photo-f17278487-960.webp",
+    "photo-f17278487-1280.webp",
+    "photo-f17278487.webp",
+    "photo-f17278487-780x975.webp"
+   ],
+   "id": "f17278487",
+   "alt": "Barber Shop \"Kinotoko\" (Tokyo, c.1910) in Meiji Mura",
+   "by": "Collin Grady",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Barber_Shop_%22Kinotoko%22_(Tokyo,_c.1910)_in_Meiji_Mura.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f4853595.webp",
+   "files": [
+    "photo-f4853595-500.webp",
+    "photo-f4853595-960.webp",
+    "photo-f4853595-1280.webp",
+    "photo-f4853595.webp",
+    "photo-f4853595-780x975.webp"
+   ],
+   "id": "f4853595",
+   "alt": "Coiffeuse musée viarmes",
+   "by": "Chatsam",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Coiffeuse_mus%C3%A9e_viarmes.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f115207178.webp",
+   "files": [
+    "photo-f115207178-500.webp",
+    "photo-f115207178-960.webp",
+    "photo-f115207178-1280.webp",
+    "photo-f115207178.webp",
+    "photo-f115207178-780x975.webp"
+   ],
+   "id": "f115207178",
+   "alt": "Jorj barbershop in mashhad iran canon photography mostafa meraji 08",
+   "by": "Mostafameraji",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorj_barbershop_in_mashhad_iran_canon_photography_mostafa_meraji_08.jpg",
    "source": "Wikimedia Commons"
   }
  ]
